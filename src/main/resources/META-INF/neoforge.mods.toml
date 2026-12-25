@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="playtime_quickloot"
+version="1.4.0"
+displayName="MTS:  Fallout-Style Chest Menu"
+authors="Marquis the Sage"
+logoFile="icon.png"
+logoBlur=false
+description="Preview containers and take items without opening an inventory screen in local single-player worlds."
+[[dependencies.playtime_quickloot]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.playtime_quickloot]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.playtime_quickloot]]
+modId="lootr"
+type="optional"
+versionRange="[1.21.1-1.11.38.127,1.21.1-1.11.38.128]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.playtime_quickloot]]
+modId="travelersbackpack"
+type="optional"
+versionRange="[10.1.42,10.1.43]"
+ordering="AFTER"
+side="BOTH"

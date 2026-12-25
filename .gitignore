@@ -1,0 +1,7 @@
+/libs/
+/build/
+*.jar
+*.class
+.idea/
+.vscode/
+.gradle/
